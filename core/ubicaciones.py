@@ -14,6 +14,7 @@ from utils.normalizacion import (
 
 FALLBACK = {
     "REBA01",
+    "REBA02",
     "MIX01",
     *(f"STREC{i:02d}" for i in range(1, 6))
 }
